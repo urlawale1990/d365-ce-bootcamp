@@ -33,7 +33,9 @@ The catch-up after Weeks 1–3 moved the early deadlines. From Week 10, deadline
 | 16 | [Final capstone and board presentation](week-16-northwind-task.md) | 27–28 Feb | Sun 28 Feb (present) |
 | 17 | [Patient-facing agent (optional)](week-17-northwind-task.md) | 6–7 Mar | Sat 13 Mar |
 
-**Before the break:** your trials end by 31 December. Export your Northwind solution (managed and unmanaged) and your data on 19–20 December, as in the [Week 8 lab](../../labs/week-08-contoso-lab.md#step-4--save-your-work-before-the-trials-end-15-minutes-everyone). Weeks 7 and 8 are built on your new trial in January.
+**Before the break:** your trials end by 31 December. Export your Northwind solution (managed and unmanaged) and your data on 19–20 December, as in the [Week 8 lab](../../labs/week-08-contoso-lab.md#part-3--save-your-work-before-the-trials-end-15-minutes-everyone). Weeks 7 and 8 are built on your new trial in January.
+
+**Over the break:** the [holiday project](../holiday-project.md) and the [rewritten Northwind backlog](../northwind-backlog-by-week.md) for updating your Azure DevOps stories.
 
 ## Client material
 

@@ -13,7 +13,7 @@ Everything you build from Week 4 onwards goes in the **Contoso Configuration** s
 | 5 | 28–29 Nov | [User interface](week-05-contoso-lab.md) | Appliance forms and views, Contoso Service app, dashboard, command button, email templates |
 | 6 | 5–6 Dec | [Logic and solutions](week-06-contoso-lab.md) | 3 business rules, installation BPF, solution export and import, auditing |
 | 7 | 12–13 Dec | [Lead to cash](week-07-contoso-lab.md) | 3 qualified leads, starter catalogue, quote → order → invoice, won and lost |
-| 8 | 19–20 Dec | [Configuring Sales](week-08-contoso-lab.md) | Product family and bundle, territories, goals, forecast, sequences, Copilot, **export before the break** |
+| 8 | 19–20 Dec | [Configuring Sales](week-08-contoso-lab.md) | Contoso Service app, decommission-reason business rule, **export before the break**, product catalogue, forecast, sequences, Copilot |
 | 9 | 9–10 Jan | [Customer Service](week-09-contoso-lab.md) | Rebuild on new trials, subjects, 5 cases, queue, routing, entitlement, SLA |
 | 10 | 16–17 Jan | [Service productivity](week-10-contoso-lab.md) | 5 knowledge articles, workspace, Copilot, survey, analytics |
 | 11 | 23–24 Jan | [Customer Insights](week-11-contoso-lab.md) | Segment, marketing email, form, trigger-based journey |
